@@ -131,3 +131,9 @@ This project is developed for educational and portfolio purposes and is not inte
 **Karthik Modepalli**
 
 GitHub: https://github.com/Karthik1212121
+
+## Live Demo
+
+Try the deployed Credit Card Fraud Detection application:
+
+[Launch Streamlit App](https://karthik-credit-card-fraud-detection.streamlit.app/)
