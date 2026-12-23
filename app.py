@@ -89,7 +89,7 @@ elif page == "Fraud Prediction":
     )
 
     # Load transaction dataset
-    data = pd.read_csv("creditcard.csv")
+    data = pd.read_csv("sample_transactions.csv")
 
     # Select transaction type
     transaction_type = st.selectbox(
